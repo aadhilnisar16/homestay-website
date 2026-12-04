@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Contact | Araliya House, Mirissa</title>
+<meta name="description" content="Message us on WhatsApp for the fastest reply. Address, directions, booking request form and answers to common questions.">
+<link rel="canonical" href="https://www.example.lk/contact.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Get in touch with Araliya House">
+<meta property="og:description" content="Message us on WhatsApp for the fastest reply.">
+<meta property="og:image" content="https://www.example.lk/images/og-image.jpg">
+<meta name="theme-color" content="#2A55A3">
+<link rel="icon" href="svg/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="css/main.css">
+<script src="js/head.js"></script>
+<script defer src="js/vendor/gsap.min.js"></script>
+<script defer src="js/vendor/ScrollTrigger.min.js"></script>
+<script defer src="js/vendor/SplitText.min.js"></script>
+<script defer src="js/vendor/lenis.min.js"></script>
+<script defer src="js/site.js"></script>
+<script defer src="js/motion.js"></script>
+</head>
+<body data-page="contact" data-title="Contact">
+<div class="page-wrap">
+<main id="main">
+
+  <!-- ===== Contact 12.1: Page hero ===== -->
+  <section class="page-hero contact-hero">
+    <div class="wrap">
+      <div class="wa-big" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path fill="currentColor" d="M8.8 7.8c.3-.6.6-.6.9-.6h.6c.2 0 .4 0 .6.5l.8 1.9c.1.2.1.4 0 .6l-.5.7c-.1.2-.2.3 0 .6.5.9 1.2 1.7 2.1 2.3.3.2.5.2.7 0l.6-.7c.2-.2.4-.2.6-.1l1.8.9c.3.1.4.2.4.4 0 .5-.2 1.2-.7 1.6-.6.4-1.3.6-2 .5-1-.2-2.4-.7-3.8-2-1.6-1.4-2.5-3-2.7-4-.2-.9.2-1.9.6-2.6z"/></svg></div>
+      <p class="eyebrow">Contact</p>
+      <h1 data-split>Get in touch</h1>
+      <p class="lead" data-reveal>Message us on WhatsApp for the fastest reply.</p>
+      <span class="time-chip" data-localtime></span>
+    </div>
+  </section>
+
+  <!-- ===== Contact 12.2: Contact options ===== -->
+  <section class="section" style="padding-top:0">
+    <div class="wrap"><div class="contact-grid" data-render="contact-options" data-reveal="stagger"></div></div>
+  </section>
+
+  <!-- ===== Contact 12.3: Booking form (inline) ===== -->
+  <section class="section band">
+    <div class="wrap contact-two contact-book">
+      <div>
+        <p class="eyebrow">Booking</p>
+        <h2 data-split>Send a booking request</h2>
+        <p class="lead">Pick a room and your dates. The form writes the WhatsApp message for you.</p>
+        <ul class="flower-list" style="margin-top:24px"><li>No payment online</li><li>Breakfast, Wi-Fi and hot water included</li><li>The owner replies with availability and the final price</li></ul>
+      </div>
+      <div data-render="booking-inline"></div>
+    </div>
+  </section>
+
+  <!-- ===== Contact 12.4: How to find us ===== -->
+  <section class="section">
+    <div class="wrap contact-two">
+      <div>
+        <p class="eyebrow">Directions</p>
+        <h2 data-split>How to find us</h2>
+        <p class="lead"><span data-site="street">12 Temple Lane</span>, <span data-site="town">Mirissa</span>, Sri Lanka</p>
+        <p>200 m past the temple, blue gate on the left. Free parking inside.</p>
+        <div class="btn-row">
+          <a class="btn" data-maps target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" style="width:18px;height:18px"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span>Open in Google Maps</span></a>
+          <a class="btn btn--ghost" data-wa="Hi, could you send me directions to {name}?">Ask for directions</a>
+        </div>
+      </div>
+      <svg class="find-map" viewBox="0 0 640 480" role="img" aria-label="Map: follow the main road, turn up the lane past the temple, the homestay has a blue gate on the left">
+        <defs>
+          <filter id="rough"><feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="5"/></filter>
+          <clipPath id="archClip"><path d="M-30 34V-6a30 30 0 0 1 60 0v40z"/></clipPath>
+          <mask id="fmRoute" maskUnits="userSpaceOnUse" x="0" y="0" width="640" height="480"><path class="rmask" d="M30 404C150 404 230 402 300 398C300 340 330 280 380 250S450 200 470 196" stroke="#fff" stroke-width="14" fill="none" stroke-linecap="round"/></mask>
+        </defs>
+        <path class="sea map-sea" d="M640 0H430c-20 50 30 80 80 100s130 40 130 70z"/>
+        <text x="560" y="40" style="fill:#1C3B78">Sea</text>
+        <g filter="url(#rough)">
+          <path class="road-main" d="M-20 404C200 404 420 396 660 380"/>
+          <path class="road-lane" d="M300 400C300 340 330 280 380 250S450 200 520 190"/>
+        </g>
+        <text x="30" y="448">Main road</text>
+        <g transform="translate(250 340)"><g class="map-temple">
+          <path d="M-28 0h56l-6-10h-44z" fill="#FFFDF5" stroke="#1A2340" stroke-width="2"/>
+          <path d="M-18-10a18 18 0 0 1 36 0z" fill="#FFFDF5" stroke="#1A2340" stroke-width="2"/>
+          <path d="M0-28v-12" stroke="#1A2340" stroke-width="2"/><circle cy="-43" r="3.5" fill="#E9C77F"/>
+          <text x="-30" y="24">Temple</text>
+        </g></g>
+        <path class="route" d="M30 404C150 404 230 402 300 398C300 340 330 280 380 250S450 200 470 196" mask="url(#fmRoute)"/>
+        <g transform="translate(490 160)">
+          <g class="map-arch-photo"><g clip-path="url(#archClip)"><rect x="-30" y="-36" width="60" height="70" fill="#A9C99A"/><image href="images/home-hero-1.jpg" x="-30" y="-36" width="60" height="70" preserveAspectRatio="xMidYMid slice"/></g></g>
+          <path d="M-30 34V-6a30 30 0 0 1 60 0v40z" fill="none" stroke="#2A55A3" stroke-width="4"/>
+          <g class="map-gate" transform="translate(-50 20)"><rect width="16" height="14" rx="1" fill="#2A55A3"/><path d="M4 0v14M8 0v14M12 0v14" stroke="#fff" stroke-width="1"/></g>
+          <g transform="translate(0 -50)"><g class="map-pin"><path d="M0 0c-8-10-12-15-12-21a12 12 0 0 1 24 0c0 6-4 11-12 21z" fill="#F29A2E"/><circle cy="-21" r="4" fill="#fff"/></g></g>
+          <g transform="translate(-60 66)"><g class="map-label"><rect x="-78" y="-19" width="156" height="30" rx="8" fill="#fff" stroke="#1A2340" stroke-opacity=".15"/><text text-anchor="middle" y="2" style="fill:#1A2340">Blue gate on the left</text></g></g>
+        </g>
+      </svg>
+    </div>
+  </section>
+
+  <!-- ===== Contact 12.5: FAQ ===== -->
+  <section class="section band">
+    <div class="wrap">
+      <p class="eyebrow">Questions</p>
+      <h2 data-split>Good to know</h2>
+      <div data-render="faq"></div>
+    </div>
+  </section>
+
+</main>
+</div>
+</body>
+</html>

@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Gallery | Araliya House, Mirissa</title>
+<meta name="description" content="Photos of the house, the garden rooms, breakfast and the beach and temple nearby.">
+<link rel="canonical" href="https://www.example.lk/gallery.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="A look around Araliya House">
+<meta property="og:description" content="The house, the rooms and the places nearby.">
+<meta property="og:image" content="https://www.example.lk/images/og-image.jpg">
+<meta name="theme-color" content="#2A55A3">
+<link rel="icon" href="svg/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="css/main.css">
+<script src="js/head.js"></script>
+<script defer src="js/vendor/gsap.min.js"></script>
+<script defer src="js/vendor/ScrollTrigger.min.js"></script>
+<script defer src="js/vendor/SplitText.min.js"></script>
+<script defer src="js/vendor/Draggable.min.js"></script>
+<script defer src="js/vendor/lenis.min.js"></script>
+<script defer src="js/site.js"></script>
+<script defer src="js/motion.js"></script>
+<script defer src="js/webgl.js"></script>
+</head>
+<body data-page="gallery" data-title="Gallery">
+<div class="page-wrap">
+<main id="main">
+
+  <!-- ===== Gallery 11.1: Page hero, mosaic zooms out ===== -->
+  <section class="g-hero">
+    <div class="g-hero-sticky">
+      <div class="g-hero-grid" data-render="g-hero"></div>
+      <div class="g-hero-copy">
+        <h1>A look around</h1>
+        <p class="lead" style="margin-inline:auto">The house, the rooms and the places nearby.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Gallery 11.2 + 11.3: Filters and the light table ===== -->
+  <section class="section">
+    <div class="wrap">
+      <div class="gallery-tools">
+      <div class="filters" role="group" aria-label="Filter photos">
+        <span class="filter-pill" aria-hidden="true"></span>
+        <button type="button" aria-pressed="true" data-filter="all">All</button>
+        <button type="button" aria-pressed="false" data-filter="property">Property</button>
+        <button type="button" aria-pressed="false" data-filter="rooms">Rooms</button>
+        <button type="button" aria-pressed="false" data-filter="surroundings">Surroundings</button>
+      </div>
+      <button type="button" class="shuffle"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h3c4 0 5 10 9 10h5M3 17h3c1.6 0 2.7-1.6 3.6-3.4M14.4 10.4C15.3 8.6 16.4 7 18 7h2M17 4l3 3-3 3M17 14l3 3-3 3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Shuffle the prints</button>
+      <p class="table-hint muted">Drag the prints around. Click one to look closer.</p>
+      </div>
+      <div class="table" data-render="table"></div>
+    </div>
+  </section>
+
+  <!-- ===== Gallery 11.5: Call to action ===== -->
+  <section class="section band">
+    <div class="wrap" style="text-align:center">
+      <h2 data-split>Like what you see?</h2>
+      <p class="lead" style="margin-inline:auto">Choose a room and send your dates on WhatsApp.</p>
+      <div class="btn-row" style="justify-content:center"><button class="btn" type="button" data-book><svg class="ico ico-cal" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4"/><path class="page" d="M3 10h18v-2a3 3 0 0 0-3-3H6a3 3 0 0 0-3 3z"/></svg><span>Check dates</span></button></div>
+    </div>
+  </section>
+
+</main>
+</div>
+</body>
+</html>
